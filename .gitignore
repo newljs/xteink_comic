@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+
+# 本地测试用第三方漫画 EPUB，不随仓库分发
+植物大战僵尸2·恐龙与黄金城 - 笑江南.epub
